@@ -1,0 +1,16 @@
+body {
+    direction: rtl;
+    text-align: right;
+    font-family: 'Vazirmatn', sans-serif;
+    background-color: #f9f9f9;
+}
+
+.card-title {
+    color: #1a1a1a;
+}
+
+.card-footer a:hover {
+    background-color: #ff0000;
+    color: #fff;
+
+}
